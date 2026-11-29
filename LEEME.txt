@@ -1,0 +1,38 @@
+CENTINELA - versión 3.5
+=======================
+App para conductores de Uber Moto: avisa cuando el retiro o el destino de un pedido cae en una zona peligrosa que vos marcaste.
+
+PASOS PARA COMPILAR (desde la PC)
+1. Subí TODO el contenido de esta carpeta a tu repositorio privado de GitHub (Add file > Upload files, arrastrando la carpeta "app" y los archivos sueltos). Commit changes.
+2. Pestaña "Actions": esperá unos 5 minutos hasta la tilde verde.
+3. Entrá a la ejecución, bajá hasta "Artifacts" y descargá "ZonaSegura-apk" (un zip con app-debug.apk).
+4. Pasá el APK al celular e instalalo encima de la versión anterior (la firma es la misma, no se pierde nada).
+Si aparece una X roja, copiá las líneas que empiezan con "e:" y mandámelas.
+
+USO
+1. Abrí Centinela y tocá "Activar vigilancia". Aceptá el permiso de ubicación y el de captura de pantalla.
+2. Permití los avisos y el cartel sobre otras apps (la app muestra los botones en "Para que funcione").
+3. Zonas: dibujalas en el mapa ("Dibujar o editar zonas"), o marcá un lugar con el reporte rápido. Cada zona tiene nivel (peligro, precaución, atención) y horario.
+4. Sacá la app de la optimización de batería (Ajustes > Apps > Centinela > Batería > Sin restricciones).
+5. Conectate en Uber. Si un pedido cae en una zona, suena la alarma y aparece el cartel.
+
+REPORTE RAPIDO
+Tres formas de marcar donde estás parado: botón flotante sobre Uber, botones de la notificación de Centinela y tarjeta en la pantalla principal.
+
+COPIA DE SEGURIDAD
+"Guardar copia de seguridad" guarda todas tus zonas en un archivo. "Restaurar copia de seguridad" las vuelve a cargar (si una zona tiene el mismo nombre, se reemplaza).
+
+PRIVACIDAD
+La imagen de la pantalla nunca se guarda ni se envía. Solo se guarda el texto cuando parece un pedido. La búsqueda de direcciones en el mapa usa internet.
+
+IMPORTANTE - CLAVE DE FIRMA
+El archivo app/centinela.keystore es la clave con la que se firma Centinela. Guardá una copia en un lugar seguro (no la compartas ni la subas a un repositorio público). Si se pierde, las nuevas versiones no se pueden instalar encima de la anterior.
+
+NOVEDADES
+3.6: clave de firma propia (primera versión pública). Hay que desinstalar la versión anterior una sola vez (antes, guardá la copia de seguridad).
+3.5: agregar una localidad o barrio completo escribiendo su nombre.
+3.4: la app es independiente (se quitó la importación de Driver360).
+3.3: filtra textos que no son direcciones, corrige números mal leídos, copia de seguridad.
+3.2: ícono nuevo, botones de zonas, reporte rápido.
+3.1: niveles de peligro, horarios y reportes.
+3.0: nombre Centinela y nuevo diseño.
