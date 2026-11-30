@@ -1,9 +1,9 @@
 {
-  "versionCode": 19,
-  "versionName": "4.1",
+  "versionCode": 20,
+  "versionName": "4.2",
   "notes": [
-    "Avisos de actualización: Centinela te notifica cuando hay una versión nueva.",
-    "Botón «Buscar actualizaciones» en Ajustes."
+    "Menú lateral (☰) para ir directo a cada sección.",
+    "Sonido propio de Centinela, suave, sin usar la alarma del celular."
   ],
   "apkUrl": "https://github.com/Viking-game-studio/Centinela/releases/latest/download/Centinela.apk"
 }
