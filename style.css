@@ -9,7 +9,7 @@ nav .brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spaci
 nav .links a{margin-left:18px;text-decoration:none;color:var(--muted);font-size:.92rem}
 nav .links a:hover{color:#fff}
 .hero{text-align:center;padding:36px 0 52px}
-.hero svg{width:132px;height:132px;filter:drop-shadow(0 10px 40px rgba(168,85,247,.55))}
+.hero img{width:132px;height:auto;filter:drop-shadow(0 10px 40px rgba(168,85,247,.55))}
 .hero h1{font-size:clamp(2.2rem,7vw,3.4rem);letter-spacing:.12em;margin-top:14px;background:linear-gradient(90deg,#fff,var(--light));-webkit-background-clip:text;background-clip:text;color:transparent}
 .hero p.tag{font-size:clamp(1.05rem,3.4vw,1.3rem);color:var(--muted);max-width:560px;margin:10px auto 0}
 .btn{display:inline-block;margin-top:26px;padding:16px 34px;border-radius:999px;background:linear-gradient(90deg,#d4a5ff,#b070f8);color:#0d0b12;font-weight:800;font-size:1.08rem;text-decoration:none;box-shadow:0 10px 30px rgba(168,85,247,.4);transition:transform .15s}
@@ -46,3 +46,11 @@ footer{border-top:1px solid var(--border);margin-top:30px;padding:26px 0 40px;co
 .prose h2{margin-top:26px}
 .prose p,.prose li{color:var(--muted);margin-top:8px}
 .prose ul{margin-left:20px}
+
+@media (max-width:560px){
+  nav{flex-direction:column;gap:8px;padding:14px 0 4px}
+  nav .links{display:flex;justify-content:center;gap:4px;flex-wrap:nowrap;width:100%}
+  nav .links a{margin:0 8px;white-space:nowrap;font-size:.9rem}
+  .hero{padding-top:20px}
+}
+nav .links a{white-space:nowrap}
