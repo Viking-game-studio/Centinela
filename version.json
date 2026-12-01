@@ -1,9 +1,9 @@
 {
-  "versionCode": 21,
-  "versionName": "5.0",
+  "versionCode": 22,
+  "versionName": "5.1",
   "notes": [
-    "Nuevo: mapas de la comunidad. Descargá zonas de otros conductores y compartí las tuyas.",
-    "Me gusta, reportes y mapas más votados primero."
+    "Más liviana: usa menos batería y memoria al vigilar.",
+    "El aviso llega más rápido."
   ],
   "apkUrl": "https://github.com/Viking-game-studio/Centinela/releases/latest/download/Centinela.apk"
 }
