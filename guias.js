@@ -1,6 +1,6 @@
 // ===== Configuración =====
 // Alias para donaciones (transferencia). Si queda vacío, la sección de donación no se muestra.
-const ALIAS = "";
+const ALIAS = "Matias5036";
 
 // ===== Menú y pestañas =====
 const ORDER = ["inicio", "instalar", "primeros", "zonas", "uso", "comunidad", "copia", "ayuda", "faq", "novedades", "apoyar"];
