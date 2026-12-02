@@ -10,90 +10,120 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="wrap">
-<nav>
-  <a class="brand" href="#">CENTINELA</a>
-  <div class="links"><a href="#instalar">Instalar</a><a href="#primeros">Primeros pasos</a><a href="#ayuda">Ayuda</a><a href="#novedades">Novedades</a></div>
+<header class="top">
+  <button class="burger" id="burger" aria-label="Abrir menú">☰</button>
+  <a class="brand" href="#inicio"><img src="favicon.png" alt="">CENTINELA</a>
+  <a class="dl" href="https://github.com/Viking-game-studio/Centinela/releases/latest/download/Centinela.apk">⬇ Descargar</a>
+</header>
+<div class="shade" id="shade"></div>
+<nav class="drawer" id="drawer" aria-label="Secciones">
+  <div class="head"><img src="favicon.png" alt="">CENTINELA</div>
+  <a href="#inicio"><span class="e">🏠</span>Inicio</a>
+  <a href="#instalar"><span class="e">⬇</span>Cómo instalarla</a>
+  <a href="#primeros"><span class="e">✅</span>Primeros pasos</a>
+  <a href="#zonas"><span class="e">🗺</span>Marcar mis zonas</a>
+  <a href="#uso"><span class="e">🛵</span>Usarla al trabajar</a>
+  <a href="#comunidad"><span class="e">👥</span>Mapas de la comunidad</a>
+  <a href="#copia"><span class="e">💾</span>Copia de seguridad</a>
+  <div class="sep"></div>
+  <a href="#ayuda"><span class="e">🛠</span>Si algo no funciona</a>
+  <a href="#faq"><span class="e">❓</span>Preguntas frecuentes</a>
+  <a href="#novedades"><span class="e">✨</span>Novedades</a>
+  <div class="sep"></div>
+  <a href="#apoyar" class="don" id="navDon"><span class="e">☕</span>Apoyá a Centinela</a>
+  <a href="privacidad.html"><span class="e">🔒</span>Privacidad</a>
 </nav>
 
-<header class="hero">
-  <img src="logo.png" alt="Logo de Centinela" width="150" height="169">
-  <h1>CENTINELA</h1>
-  <p class="tag">Te avisa cuando un viaje sale o va hacia una zona peligrosa, antes de que lo aceptes.</p>
-  <a class="btn" href="https://github.com/Viking-game-studio/Centinela/releases/latest/download/Centinela.apk">⬇ Descargar para Android</a>
-  <p class="meta">Versión 5.1 · Gratis · Sin cuentas ni publicidad</p>
-</header>
+<main class="page"><div class="wrap">
 
-<section id="como">
-  <h2>¿Qué es Centinela?</h2>
-  <p class="sub">Una app para choferes de Uber y DiDi (moto o auto). Te avisa <b>antes de aceptar un viaje</b> si el lugar de retiro o el destino está en una zona que vos marcaste como peligrosa.</p>
+<section class="tab" id="t-inicio">
+  <header class="hero">
+    <img src="logo.png" alt="Logo de Centinela" width="150" height="169">
+    <h1>CENTINELA</h1>
+    <p class="tag">Te avisa cuando un viaje sale o va hacia una zona peligrosa, antes de que lo aceptes.</p>
+    <a class="btn" href="https://github.com/Viking-game-studio/Centinela/releases/latest/download/Centinela.apk">⬇ Descargar para Android</a>
+    <p class="meta">Versión 5.1 · Gratis · Sin cuentas ni publicidad</p>
+  </header>
   <div class="grid">
-    <div class="card"><div class="ic">1️⃣</div><h3>Marcás tus zonas</h3><p>Una sola vez, en un mapa: los barrios o calles donde no querés ir.</p></div>
-    <div class="card"><div class="ic">2️⃣</div><h3>Trabajás normal</h3><p>Dejás Centinela prendida y usás Uber o DiDi como siempre.</p></div>
+    <div class="card"><div class="ic">1️⃣</div><h3>Marcás tus zonas</h3><p>Una sola vez, en un mapa: los barrios o calles donde no querés ir. O bajás los mapas de otros conductores.</p></div>
+    <div class="card"><div class="ic">2️⃣</div><h3>Trabajás normal</h3><p>Dejás Centinela prendida y usás Uber o DiDi como siempre, en moto o en auto.</p></div>
     <div class="card"><div class="ic">3️⃣</div><h3>Te avisa</h3><p>Si llega un viaje que sale o va a una de tus zonas, suena un aviso, vibra y aparece un cartel de color.</p></div>
   </div>
-  <div class="tip"><b>Qué necesitás:</b> un celular <b>Android</b> (versión 8 o más nueva), internet y tener Uber o DiDi. <b>No funciona en iPhone.</b> Es gratis y no pide cuenta ni registro.</div>
+  <div class="vid"><video controls playsinline preload="none" poster="videos/presentacion.jpg" src="videos/presentacion.mp4"></video>
+    <div><b>Mirá Centinela en 24 segundos</b><p>Qué hace y cómo te avisa cuando llega un viaje a una zona peligrosa.</p></div></div>
+  <div class="tip"><b>Qué necesitás:</b> un celular <b>Android</b> (versión 8 o más nueva), internet y tener Uber o DiDi. <b>No funciona en iPhone.</b></div>
+  <h2 style="margin-top:30px">¿Por dónde empiezo?</h2>
+  <p class="sub">Seguí las guías en orden. Cada una tiene pasos animados.</p>
+  <div class="go">
+    <a href="#instalar"><span>⬇</span>1. Instalarla<small>3 minutos</small></a>
+    <a href="#primeros"><span>✅</span>2. Primeros pasos<small>Permisos y activar</small></a>
+    <a href="#zonas"><span>🗺</span>3. Marcar mis zonas<small>Dibujar en el mapa</small></a>
+    <a href="#uso"><span>🛵</span>4. Usarla al trabajar<small>El día a día</small></a>
+  </div>
 </section>
 
-<section id="instalar">
-  <h2>Cómo instalarla, paso a paso</h2>
-  <p class="sub">Todavía no está en Play Store, así que se instala desde un archivo. Tarda unos 3 minutos. Hacelo desde tu celular.</p>
-  <ol class="steps">
-    <li><b>Descargá el archivo.</b> Tocá el botón violeta <b>"Descargar para Android"</b> de arriba.<small>Es un archivo llamado Centinela.apk. Si te pregunta si querés descargarlo, aceptá.</small></li>
-    <li><b>Si el celular avisa que el archivo "puede dañar tu dispositivo", tocá "Descargar de todos modos".</b><small>Ese aviso sale con cualquier app que no viene de Play Store. Es normal.</small></li>
-    <li><b>Abrí el archivo.</b> Cuando termine, tocá <b>"Abrir"</b> en el aviso de abajo, o buscá el archivo en la carpeta <b>Descargas</b> o en las notificaciones.</li>
-    <li><b>Permití instalar.</b> El celular te va a decir que por seguridad no permite instalar desde ese lugar. Tocá <b>"Ajustes"</b>, activá <b>"Permitir desde esta fuente"</b> y volvé atrás con la flecha.<small>Si tu navegador es Chrome, aparecerá "Chrome" como la fuente. Es lo que tenés que permitir.</small></li>
-    <li><b>Tocá "Instalar".</b> Si Google Play Protect te muestra otro aviso, tocá <b>"Más detalles"</b> y después <b>"Instalar de todos modos"</b>.</li>
-    <li><b>Tocá "Abrir"</b> y listo, ya tenés Centinela.</li>
-  </ol>
-  <div class="tip"><b>¿Ya la tenés instalada?</b> Hacé lo mismo: la versión nueva se instala encima de la anterior y no perdés tus zonas ni tus ajustes.</div>
-  <div class="tip"><b>Los nombres pueden cambiar un poco</b> según la marca de tu celular (Samsung, Motorola, Xiaomi, etc.), pero el camino es el mismo.</div>
+<section class="tab" id="t-instalar">
+  <h1 class="t">Cómo instalarla</h1>
+  <p class="sub">Todavía no está en Play Store, así que se instala desde un archivo. Hacelo desde tu celular. Tocá <b>Siguiente</b> para ir paso a paso.</p>
+  <div class="guide" data-guide="instalar"></div>
+  <div class="vid"><video controls playsinline preload="none" poster="videos/instalar.jpg" src="videos/instalar.mp4"></video>
+    <div><b>Preferís verlo en video</b><p>La instalación completa, paso a paso, en 30 segundos.</p></div></div>
+  <div class="tip"><b>¿Ya la tenés instalada?</b> Hacé lo mismo: la versión nueva se instala encima y no perdés tus zonas ni tus ajustes.</div>
+  <div class="tip"><b>Los nombres pueden cambiar un poco</b> según la marca de tu celular (Samsung, Motorola, Xiaomi…), pero el camino es el mismo.</div>
 </section>
 
-<section id="primeros">
-  <h2>Primeros pasos</h2>
-  <p class="sub">Hacelo en orden la primera vez. Después no hace falta repetirlo.</p>
-  <ol class="steps">
-    <li><b>Dale los permisos.</b> En la pantalla de <b>Inicio</b> hay una tarjeta <b>"Para que funcione"</b>. Tocá cada botón que veas y aceptá.<small><b>Avisos:</b> para mostrarte la alerta. <b>Cartel sobre otras apps:</b> para que el cartel aparezca encima de Uber o DiDi (buscá Centinela en la lista y activalo). <b>Ubicación:</b> para el reporte rápido.</small></li>
-    <li><b>Si un permiso no te deja activarlo</b>, andá a Ajustes del celular → Apps → Centinela → los tres puntitos ⋮ (arriba a la derecha) → <b>"Permitir ajustes restringidos"</b>. Después volvé a intentar.</li>
-    <li><b>Marcá tus zonas.</b> Tocá el menú <b>☰</b> (arriba a la izquierda) y elegí <b>"Mapa de zonas"</b>.<small>Tocá el mapa para ir poniendo puntos alrededor del lugar, como si lo rodearas con una línea. Con 3 o más puntos ya forma una zona. Después tocá <b>Guardar</b>, ponele un nombre y elegí qué tan peligrosa es.</small></li>
-    <li><b>O agregá un barrio entero sin dibujar.</b> En el mapa tocá <b>"Agregar localidad o barrio completo"</b>, escribí el nombre (por ejemplo "Villa de Mayo") y se marca solo.</li>
-    <li><b>Sacale la restricción de batería.</b> Ajustes del celular → Apps → Centinela → Batería → <b>"Sin restricciones"</b>.<small>Si no, Android puede cerrarla sola mientras trabajás.</small></li>
-    <li><b>Activá la vigilancia.</b> En <b>Inicio</b> tocá <b>"Activar vigilancia"</b>. Android te va a preguntar si querés compartir o grabar la pantalla: tocá <b>"Iniciar ahora"</b>.<small>Centinela solo mira la pantalla para encontrar la tarjeta del viaje. No graba video ni guarda imágenes. Android te lo pregunta cada vez que la activás.</small></li>
-    <li><b>Probala.</b> En el menú ☰ → <b>"Cómo te aviso"</b> → <b>"Probar la alerta"</b> para ver y escuchar cómo avisa.</li>
-  </ol>
+<section class="tab" id="t-primeros">
+  <h1 class="t">Primeros pasos</h1>
+  <p class="sub">Hacelo una sola vez, en orden. Después no hace falta repetirlo.</p>
+  <div class="guide" data-guide="primeros"></div>
 </section>
 
-<section id="uso">
-  <h2>Cómo usarla todos los días</h2>
-  <ol class="steps">
-    <li><b>Antes de conectarte</b>, abrí Centinela y tocá <b>"Activar vigilancia"</b>.</li>
-    <li><b>Abrí Uber o DiDi</b> y trabajá como siempre. Centinela queda funcionando por detrás.</li>
-    <li><b>Cuando llegue un viaje</b>, mirá la pantalla: si el retiro o el destino cae en una de tus zonas, suena un aviso suave, vibra el celular y aparece un cartel de color arriba. Si no pasa nada, el viaje está fuera de tus zonas.</li>
-    <li><b>Si estás parado en un lugar feo</b>, usá el <b>reporte rápido</b>: tocá el botón flotante de la bandera (o los botones de la notificación) y elegí <b>Robo</b>, <b>Oscura</b> o <b>Conflictiva</b>. Queda marcado donde estás.</li>
-    <li><b>Al terminar de trabajar</b>, abrí Centinela y tocá <b>"Detener vigilancia"</b> para ahorrar batería.</li>
-  </ol>
+<section class="tab" id="t-zonas">
+  <h1 class="t">Marcar mis zonas</h1>
+  <p class="sub">Las zonas son los lugares donde no querés ir. Las dibujás una vez y quedan guardadas.</p>
+  <div class="guide" data-guide="zonas"></div>
+  <div class="vid"><video controls playsinline preload="none" poster="videos/marcar-zona.jpg" src="videos/marcar-zona.mp4"></video>
+    <div><b>Mirá cómo se marca una zona</b><p>Video corto con el paso a paso en el mapa.</p></div></div>
   <div class="lv">
     <span class="chip c1">🔴 Peligro: aviso fuerte y cartel rojo</span>
     <span class="chip c2">🟠 Precaución: aviso suave y cartel naranja</span>
     <span class="chip c3">🟡 Atención: cartel amarillo y vibración corta</span>
   </div>
-  <h3 class="h3">¿Qué hay en el menú ☰?</h3>
+</section>
+
+<section class="tab" id="t-uso">
+  <h1 class="t">Usarla al trabajar</h1>
+  <p class="sub">Lo que hacés cada día que salís a trabajar.</p>
+  <div class="guide" data-guide="uso"></div>
+  <h3 class="h3">¿Qué hay en el menú ☰ de la app?</h3>
   <dl class="glos">
     <dt>🏠 Inicio</dt><dd>Prender o apagar la vigilancia, reporte rápido y el último viaje leído.</dd>
     <dt>🗺 Mapa de zonas</dt><dd>Dibujar, editar y agregar zonas.</dd>
-    <dt>📍 Mis zonas y copia</dt><dd>Ver tus zonas, guardar una copia de seguridad o restaurarla, y probar si una dirección cae en una zona.</dd>
+    <dt>👥 Mapas de la comunidad</dt><dd>Bajar mapas de otros conductores o subir el tuyo.</dd>
+    <dt>📍 Mis zonas y copia</dt><dd>Ver tus zonas, mapas descargados, copia de seguridad y probar una dirección.</dd>
     <dt>🕘 Historial</dt><dd>Los viajes que leyó la app.</dd>
-    <dt>🔔 Cómo te aviso</dt><dd>Sonido, vibración, cartel y botón flotante: prender o apagar cada uno.</dd>
+    <dt>🔔 Cómo te aviso</dt><dd>Sonido, vibración, cartel y botón flotante.</dd>
     <dt>🎨 Colores</dt><dd>Elegí el color de la app.</dd>
-    <dt>ℹ Acerca de</dt><dd>Versión, buscar actualizaciones y avisos de versión nueva.</dd>
+    <dt>ℹ Acerca de</dt><dd>Versión y buscar actualizaciones.</dd>
   </dl>
-  <div class="tip"><b>¿Cambiaste de celular o reinstalaste?</b> Antes, en <b>Mis zonas y copia</b> tocá <b>"Guardar copia de seguridad"</b>. En el celular nuevo, instalá Centinela y tocá <b>"Restaurar copia de seguridad"</b>.</div>
 </section>
 
-<section id="ayuda">
-  <h2>Si algo no funciona</h2>
-  <p class="sub">Los problemas más comunes y cómo resolverlos.</p>
+<section class="tab" id="t-comunidad">
+  <h1 class="t">Mapas de la comunidad</h1>
+  <p class="sub">Zonas que marcaron otros conductores. Ideal si recién empezás y no conocés la zona.</p>
+  <div class="guide" data-guide="comunidad"></div>
+  <div class="warn" style="margin-top:16px">Los mapas de la comunidad son aportes de otros conductores y son orientativos: pueden estar desactualizados o equivocados. Revisá siempre cada viaje antes de aceptarlo.</div>
+</section>
+
+<section class="tab" id="t-copia">
+  <h1 class="t">Copia de seguridad</h1>
+  <p class="sub">Para no perder tus zonas si cambiás de celular o reinstalás la app.</p>
+  <div class="guide" data-guide="copia"></div>
+</section>
+
+<section class="tab" id="t-ayuda">
+  <h1 class="t">Si algo no funciona</h1>
+  <p class="sub">Los problemas más comunes y cómo resolverlos. Tocá cada uno para ver la solución.</p>
   <details><summary>No me deja instalar la app</summary><p>Revisá que hayas permitido instalar desde la fuente (paso 4 de la instalación). Si descargaste con otro navegador, tenés que permitirlo para ese navegador. Si te sigue fallando, borrá el archivo y volvé a descargarlo.</p></details>
   <details><summary>No me deja activar un permiso (aparece gris)</summary><p>Ajustes del celular → Apps → Centinela → ⋮ (arriba a la derecha) → <b>"Permitir ajustes restringidos"</b>. Después volvé a intentar.</p></details>
   <details><summary>No suena el aviso</summary><p>Revisá que el interruptor <b>"Sonido de alerta"</b> esté prendido (menú ☰ → Cómo te aviso) y que el volumen del celular no esté en cero. El aviso de peligro sale por el volumen de <b>alarma</b> y el de precaución por el de <b>notificaciones</b>. También fijate que no tengas el modo No molestar.</p></details>
@@ -103,12 +133,26 @@
   <details><summary>El mapa sale gris o vacío</summary><p>Casi siempre es falta de internet. Revisá tus datos o el wifi y volvé a abrir el mapa.</p></details>
   <details><summary>La app se cierra sola mientras trabajo</summary><p>Sacale la restricción de batería: Ajustes del celular → Apps → Centinela → Batería → <b>"Sin restricciones"</b>.</p></details>
   <details><summary>¿Cómo la desinstalo?</summary><p>Mantené apretado el ícono de Centinela y elegí <b>"Desinstalar"</b>. Antes, guardá una copia de seguridad si querés conservar tus zonas.</p></details>
+
 </section>
 
-<section id="novedades">
-  <h2>Novedades</h2>
-  <p class="sub">Lo que se fue agregando en cada versión.</p>
+<section class="tab" id="t-faq">
+  <h1 class="t">Preguntas frecuentes</h1>
+  <p class="sub">&nbsp;</p>
+  <details><summary>¿Es gratis?</summary><p>Sí. Sin cuentas, sin publicidad y sin pagos. Si querés y podés, podés <a href="#apoyar">apoyar el proyecto</a> con una donación voluntaria.</p></details>
+  <details><summary>¿Qué hace con mi pantalla?</summary><p>Mientras la vigilancia está activa, mira la pantalla para encontrar la tarjeta del viaje y lee el texto dentro del celular. La imagen no se guarda ni se envía a ningún lado. Solo se guarda el texto cuando parece un viaje. <a href="privacidad.html">Ver política de privacidad</a>.</p></details>
+  <details><summary>¿Funciona siempre?</summary><p>Es una ayuda, no una garantía. Si una dirección no tiene número o la lectura sale mal, puede ubicarse de forma aproximada y una zona de borde puede fallar. Mirá siempre el viaje antes de aceptar.</p></details>
+  <details><summary>¿Gasta mucha batería?</summary><p>Muy poco desde la versión 5.1: solo lee la pantalla cuando algo cambia. Igual conviene detenerla cuando no estás trabajando.</p></details>
+  <details><summary>¿Qué son los mapas de la comunidad?</summary><p>Mapas de zonas que subieron otros conductores. Son orientativos y pueden estar desactualizados o equivocados: revisá cada viaje antes de aceptarlo. Al subir un mapa se hace público; no se suben tus notas ni datos personales.</p></details>
+  <details><summary>¿Puede traerme problemas con Uber o DiDi?</summary><p>Centinela es una app independiente y no tiene relación con Uber ni con DiDi. Las plataformas pueden tener reglas sobre herramientas externas que leen su pantalla. Usala bajo tu propia responsabilidad.</p></details>
+  <details><summary>Encontré un error o tengo una idea</summary><p>Contanos en <a href="https://github.com/Viking-game-studio/Centinela/issues">la página de comentarios</a>.</p></details>
 
+  <div class="warn">Centinela no está afiliada ni respaldada por Uber ni por DiDi. "Uber" y "DiDi" son marcas de sus dueños.</div>
+</section>
+
+<section class="tab" id="t-novedades">
+  <h1 class="t">Novedades</h1>
+  <p class="sub">Lo que se fue agregando en cada versión.</p>
   <div class="ver"><h3>Versión 5.1 <span class="new">ÚLTIMA</span><span class="date">Diciembre 2026</span></h3>
   <ul><li><b>Más liviana:</b> Centinela usa mucha menos batería y memoria al vigilar, así Uber y DiDi van fluidos como si no estuviera activa.</li><li>El aviso llega más rápido: el retiro y el destino se buscan en el mapa al mismo tiempo.</li><li>Todo lo anterior sigue igual, incluidos tus zonas y los mapas de la comunidad.</li></ul></div>
 
@@ -150,25 +194,25 @@
 
   <div class="ver"><h3>Versión 3.0<span class="date">Noviembre 2026</span></h3>
   <ul><li>Nuevo nombre y nuevo diseño.</li></ul></div>
+
 </section>
 
-<section id="faq">
-  <h2>Preguntas frecuentes</h2>
-  <p class="sub">&nbsp;</p>
-  <details><summary>¿Es gratis?</summary><p>Sí. Sin cuentas, sin publicidad y sin pagos.</p></details>
-  <details><summary>¿Qué hace con mi pantalla?</summary><p>Mientras la vigilancia está activa, mira la pantalla para encontrar la tarjeta del viaje y lee el texto dentro del celular. La imagen no se guarda ni se envía a ningún lado. Solo se guarda el texto cuando parece un viaje. <a href="privacidad.html">Ver política de privacidad</a>.</p></details>
-  <details><summary>¿Funciona siempre?</summary><p>Es una ayuda, no una garantía. Si una dirección no tiene número o la lectura sale mal, puede ubicarse de forma aproximada y una zona de borde puede fallar. Mirá siempre el viaje antes de aceptar.</p></details>
-  <details><summary>¿Gasta mucha batería?</summary><p>Algo más de lo normal, porque está leyendo la pantalla. Conviene detenerla cuando no estás trabajando.</p></details>
-  <details><summary>¿Qué son los mapas de la comunidad?</summary><p>Mapas de zonas que subieron otros conductores. Son orientativos y pueden estar desactualizados o equivocados: revisá cada viaje antes de aceptarlo. Al subir un mapa se hace público; no se suben tus notas ni datos personales.</p></details>
-  <details><summary>¿Puede traerme problemas con Uber o DiDi?</summary><p>Centinela es una app independiente y no tiene relación con Uber ni con DiDi. Las plataformas pueden tener reglas sobre herramientas externas que leen su pantalla. Usala bajo tu propia responsabilidad.</p></details>
-  <details><summary>Encontré un error o tengo una idea</summary><p>Contanos en <a href="https://github.com/Viking-game-studio/Centinela/issues">la página de comentarios</a>.</p></details>
+<section class="tab" id="t-apoyar">
+  <h1 class="t">Apoyá a Centinela</h1>
+  <div class="don">
+    <div class="cup">☕</div>
+    <h2>Centinela es y va a seguir siendo gratis</h2>
+    <p>La hace un conductor para otros conductores, sin publicidad y sin cobrar. Si te sirvió y podés darme una mano, cualquier aporte ayuda a seguir mejorándola. <b>No es obligatorio</b>: la app funciona igual para todos.</p>
+    <div class="alias" id="alias">—</div><br>
+    <button class="copy" id="copyAlias">📋 Copiar alias</button>
+    <p style="font-size:.9rem">Copiá el alias y hacé una transferencia desde tu banco o billetera virtual (Mercado Pago, Ualá, Brubank, etc.), por el monto que quieras. ¡Gracias!</p>
+  </div>
 </section>
 
-<div class="warn">Centinela no está afiliada ni respaldada por Uber ni por DiDi. "Uber" y "DiDi" son marcas de sus dueños.</div>
-
-<footer>
-  Centinela · Viking Game Studio · <a href="privacidad.html">Privacidad</a>
-</footer>
-</div>
+<div class="next" id="next"></div>
+<footer>Centinela · Viking Game Studio · <a href="privacidad.html">Privacidad</a></footer>
+</div></main>
+<div class="toast" id="toast">¡Alias copiado!</div>
+<script src="guias.js"></script>
 </body>
 </html>
