@@ -1,9 +1,8 @@
 {
-  "versionCode": 22,
-  "versionName": "5.1",
+  "versionCode": 23,
+  "versionName": "5.2",
   "notes": [
-    "Más liviana: usa menos batería y memoria al vigilar.",
-    "El aviso llega más rápido."
+    "Nueva sección Donación en el menú (voluntaria, la app sigue gratis)."
   ],
   "apkUrl": "https://github.com/Viking-game-studio/Centinela/releases/latest/download/Centinela.apk"
 }
